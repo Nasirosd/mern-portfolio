@@ -1,9 +1,14 @@
+import Title from '@/constants/Title'
+import Container from '@/components/Container'
 import React from 'react'
 
-const page = () => {
+const Bolgpage = () => {
   return (
-    <div>blog</div>
+   <Container>
+    <Title title ="My Bolg"/>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorem hic maxime eveniet, veritatis </p>
+   </Container>
   )
 }
 
-export default page
+export default Bolgpage

@@ -2,7 +2,7 @@ import Link from "next/link";
 import Container from "./Container";
 import Image from "next/image";
 import logo from "../assets/wlogo.png";
-import { navigation, services } from "@/constants/datd";
+import { navigation, services } from "@/constants/data";
 import {Facebook} from "lucide-react"
 
 export default function Footer() {
@@ -55,7 +55,7 @@ export default function Footer() {
         <div>
           <p className="mb-2">Reach me with</p>
           <ul>
-            <a href="https://www.facebook.com/profile.php?id=100077773333794"target= "_blank">
+            <a href="https://www.youtube.com"target= "_blank">
             <li className="w-8 h-8 bg-zinc-300 text-zinc-700 rounded-full flex items-center justify-center
             hover:bg-white hover:text-black cursor-pointer duration-300">
               <Facebook />

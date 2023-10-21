@@ -1,4 +1,4 @@
-import {Component, icons} from "lucide-react";
+import {Component, Apple,Book,Mail,Send} from "lucide-react";
 export const navigation = [
     {title:"Home", href:"/"},
     {title:"Services", href:"/services"},
@@ -19,27 +19,27 @@ export const servicesDetails =[
     {
         title: "Web Design",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Maioresfkvkdvndv jbvjhjv dhggerhuhv",
-        icon: Component,
+        icon:Component ,
     },
     {
         title: "Web Development",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Maioresfkvkdvndv jbvjhjv dhggerhuhv",
-        icon: Component,
+        icon: Book,
     },
     {
         title: "Mern Stack Devlopment",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Maioresfkvkdvndv jbvjhjv dhggerhuhv",
-        icon: Component,
+        icon: Apple,
     },
     {
         title: "Creating Article",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Maioresfkvkdvndv jbvjhjv dhggerhuhv",
-        icon: Component,
+        icon: Mail,
     },
     {
         title: "UI Desing",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Maioresfkvkdvndv jbvjhjv dhggerhuhv",
-        icon: Component,
+        icon: Send,
     },
     {
         title: "E-commers Project",

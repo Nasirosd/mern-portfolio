@@ -7,12 +7,11 @@ const AboutMe = () => {
       <div className="">
 
       <h2 className="text-2xl font-semibold">
-        Abou Me
+        About Me
       </h2>
       <p className="text-base tracking-wide mt-4">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores commodi 
-        perferendis voluptatum, sed quod, ea distinctio repellat impedit mollitia optio quos 
-        quibusdam labore quidem earum facilis. Iure, tenetur id? Lorem ipsum dolor, 
+      Like the rest of us, recruiters like reading stories. One of the most effective ways to pique recruiters' interest in you as a MERN developer is to use your unique journey as a hook.
+       Avoid using the conventional way of writing a MERN developer resume if you want to make an impact with your resume. 
       </p>
       <p className="mt-2">
         sit amet consectetur adipisicing elit. Iusto totam doloremque, hic quidem in a fugit    

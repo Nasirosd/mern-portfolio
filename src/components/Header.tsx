@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Logo from "@/assets/logo.png"
 import Link from "next/link";
-import { navigation } from "@/constants/datd";
+import { navigation } from "@/constants/data";
 import {Menu,X} from "lucide-react";
 import { useState } from "react";
 
@@ -10,7 +10,7 @@ const Header = () => {
   const [show,setShow] = useState (false)
 
   return (
-    <div className="w-full h-20 bg-desingColor/30">
+    <div className="w-full h-20 bg-[#fcd4d1] sticky top-0 z-50">
         <div className="max-w-screen-xl mx-auto h-full flex  items-center justify-between px-4 xl:px-0">
             <Link href={"/"}>
           <Image src={Logo} alt="logo img "className="w-24"/>
@@ -18,7 +18,7 @@ const Header = () => {
           <ul className=" hidden md:flex items-center text-sm uppercase gap-5 font-semibold text-zinc-600">
             {
               navigation.map((item)=>(
-                <Link href={item.href} target={item.target}>
+                <Link key={item.title} href={item.href} target={item.target}>
             
             <li className="hover:text-black cursor-pointer duration-300 relative group overflow-hidden">{item?.title}
             <span className="h-[1px] w-full bg-black inline-flex absolute left-0 bottom-0 -translate-x-[100%]
@@ -42,7 +42,7 @@ const Header = () => {
                 <Link href={item.href}>
             
             <li className="hover:text-white cursor-pointer duration-300 relative group overflow-hidden">{item?.title}
-            <span className="h-[1px] w-full bg-white inline-flex absolute left-0 bottom-0 -translate-x-[100%]
+            <span className="h-[1px] w-full bg-white inline-flex absolute left-0 bottom-0 -translate-x-[105%]
             group-hover:translate-x-0 transition-transform duration-300" /> </li>
             </Link>
               ))
